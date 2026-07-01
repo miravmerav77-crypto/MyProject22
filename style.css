@@ -1,0 +1,719 @@
+/*
+=========================================================
+اسم المشروع : منصة حجز الرحلات السياحية Sky Travel
+اسم الملف : style.css
+
+وصف الملف:
+يحتوي هذا الملف على جميع التنسيقات الخاصة
+بالموقع مثل الألوان والخطوط والأحجام والحركات.
+=========================================================
+*/
+
+/* ========================================= */
+/* إعدادات عامة تطبق على جميع عناصر الصفحة */
+/* ========================================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* تنسيق جسم الصفحة */
+
+body{
+
+    font-family: Tahoma, Arial, sans-serif;
+
+    background-color: #f5f7fa;
+
+    color: #333;
+
+    line-height: 1.7;
+
+}
+
+/* إزالة شكل الروابط الافتراضي */
+
+a{
+    text-decoration: none;
+}
+
+/* إزالة النقاط من القوائم */
+
+ul{
+    list-style: none;
+}
+
+/* ========================================= */
+/* شريط التنقل Navbar */
+/* ========================================= */
+
+.navbar{
+
+    display: flex; /*افقي*/
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background-color: #0f172a;
+
+    color: white;
+
+    padding: 18px 50px;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+}
+
+/* الشعار */
+
+.logo{
+
+    font-size: 26px;
+
+    font-weight: bold;
+
+}
+
+/* قائمة الروابط */
+
+.nav-links{
+
+    display: flex;
+
+    gap: 25px;
+
+}
+
+/* الروابط */
+
+.nav-links a{
+
+    color: white;
+
+    font-size: 17px;
+
+    transition: 0.3s;
+
+}
+
+/* تأثير عند المرور */
+
+.nav-links a:hover{
+
+    color: #38bdf8;
+
+}
+
+/* زر الوضع الليلي */
+
+#darkModeBtn{
+
+    background: white;
+
+    border: none;
+
+    padding: 10px 14px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+}
+
+/* ========================================= */
+/* قسم Hero */
+/* ========================================= */
+
+.hero{
+
+    height: 100vh;
+
+    /* صورة خلفية سياحية احترافية */
+    background-image:
+        linear-gradient(
+            rgba(0,0,0,0.6),
+            rgba(0,0,0,0.6)
+        ),
+        url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    color: white;
+}
+/* محتوى القسم */
+
+.hero-content{
+
+    width: 80%;
+
+}
+
+/* العنوان الرئيسي */
+
+.hero-content h1{
+
+    font-size: 55px;
+
+    margin-bottom: 20px;
+
+}
+
+/* الوصف */
+
+.hero-content p{
+
+    font-size: 20px;
+
+    margin-bottom: 25px;
+
+}
+
+/* زر الحجز */
+
+.btn{
+
+    background-color: #38bdf8;
+
+    color: white;
+
+    padding: 15px 30px;
+
+    border-radius: 10px;
+
+    display: inline-block;
+
+    transition: 0.3s;
+
+}
+
+/* تأثير الزر */
+
+.btn:hover{
+
+    background-color: #0ea5e9;
+
+    transform: translateY(-3px);
+
+}
+
+/* ========================================= */
+/* قسم البحث */
+/* ========================================= */
+
+.search-section{
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+}
+
+.search-section h2{
+
+    margin-bottom: 20px;
+
+}
+
+.search-section input{
+
+    width: 60%;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    border: 1px solid #ccc;
+
+    font-size: 16px;
+
+}
+
+/* ========================================= */
+/* قسم الوجهات */
+/* ========================================= */
+
+.destinations{
+
+    padding: 70px 40px;
+
+}
+
+/* عنوان القسم */
+
+.destinations h2{
+
+    text-align: center;
+
+    margin-bottom: 40px;
+
+}
+
+/* شبكة البطاقات */
+
+.cards{
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap: 25px;
+
+}
+
+/* البطاقة */
+
+.card{
+
+    background: white;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+
+    transition: 0.4s;
+
+}
+
+/* حركة عند المرور */
+
+.card:hover{
+
+    transform: translateY(-10px);
+
+}
+
+/* صورة البطاقة */
+
+.card img{
+
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+}
+
+/* محتوى البطاقة */
+
+.card h3{
+
+    padding: 15px;
+
+}
+
+.card p{
+
+    padding: 0 15px;
+
+}
+
+.card span{
+
+    display: block;
+
+    padding: 15px;
+
+    color: #0ea5e9;
+
+    font-weight: bold;
+
+}
+
+/* ========================================= */
+/* قسم المميزات */
+/* ========================================= */
+
+.features{
+
+    background: white;
+
+    padding: 70px 30px;
+
+}
+
+.features h2{
+
+    text-align: center;
+    margin-bottom: 40px;
+
+}
+
+/* صندوق المميزات */
+
+.feature-boxes{
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap: 20px;
+
+}
+
+/* بطاقة الميزة */
+
+.feature{
+
+    background: #f8fafc;
+
+    padding: 30px;
+
+    text-align: center;
+
+    border-radius: 15px;
+
+    transition: 0.3s;
+
+}
+
+.feature:hover{
+
+    transform: scale(1.05);
+
+}
+
+/* أيقونة الميزة */
+
+.feature i{
+
+    font-size: 45px;
+
+    color: #0ea5e9;
+
+    margin-bottom: 15px;
+
+}
+
+/* ========================================= */
+/* قسم الإحصائيات */
+/* ========================================= */
+
+.stats{
+
+    background: #0f172a;
+
+    color: white;
+
+    display: flex;
+
+    justify-content: space-around;
+
+    padding: 60px 20px;
+
+    text-align: center;
+
+}
+
+.stat h3{
+
+    font-size: 45px;
+
+}
+
+/* ========================================= */
+/* قسم آراء العملاء */
+/* ========================================= */
+
+.testimonials{
+
+    padding: 70px 30px;
+
+}
+
+.testimonials h2{
+
+    text-align: center;
+
+    margin-bottom: 40px;
+
+}
+
+/* الحاوية */
+
+.testimonial-container{
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap: 20px;
+
+}
+
+/* البطاقة */
+
+.testimonial{
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+
+}
+
+/* ========================================= */
+/* قسم العرض */
+/* ========================================= */
+
+.offer{
+
+    background: #38bdf8;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 60px 20px;
+
+}
+
+#countdown{
+
+    margin-top: 20px;
+
+    font-size: 40px;
+
+    font-weight: bold;
+
+}
+
+/* ========================================= */
+/* Footer */
+/* ========================================= */
+
+footer{
+
+    background: #0f172a;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px;
+
+}
+
+/* أيقونات التواصل */
+
+.social{
+
+    margin-top: 15px;
+
+}
+
+.social i{
+
+    font-size: 24px;
+
+    margin: 0 10px;
+
+    cursor: pointer;
+
+}
+
+/* ========================================= */
+/* الوضع الليلي */
+/* سيتم تفعيله عبر JavaScript */
+/* ========================================= */
+
+.dark-mode{
+
+    background-color: #111827;
+
+    color: white;
+
+}
+
+.dark-mode .card,
+.dark-mode .feature,
+.dark-mode .testimonial{
+
+    background-color: #1f2937;
+
+    color: white;
+
+}
+
+/* ========================================= */
+/* Responsive للهاتف */
+/* ========================================= */
+
+@media(max-width:768px){
+
+    .navbar{
+
+        flex-direction: column;
+
+        gap: 15px;
+
+    }
+
+    .nav-links{
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+    .hero-content h1{
+
+        font-size: 35px;
+
+    }
+
+    .search-section input{
+
+        width: 90%;
+
+    }
+
+    .stats{
+
+        flex-direction: column;
+
+        gap: 25px;
+
+    }
+
+}
+/* ===================================================== */
+/* زر العودة للأعلى (Back to Top Button) */
+/* ===================================================== */
+
+#topBtn{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    width: 50px;
+    height: 50px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #38bdf8;
+    color: white;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    display: none; /* مخفي بالبداية */
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+
+    transition: 0.3s;
+}
+
+#topBtn:hover{
+    background-color: #0ea5e9;
+    transform: translateY(-3px);
+}
+/* ===================================================== */
+/* Popup الحجز */
+/* ===================================================== */
+
+.popup{
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.7);
+
+    display: none; /* مخفية بالبداية */
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 2000;
+}
+
+/* محتوى النافذة */
+
+.popup-content{
+    background: white;
+
+    padding: 30px;
+    border-radius: 15px;
+
+    width: 350px;
+
+    position: relative;
+
+    text-align: center;
+}
+
+/* زر الإغلاق */
+
+#closePopup{
+    position: absolute;
+    top: 10px;
+    right: 15px;
+
+    font-size: 25px;
+
+    cursor: pointer;
+}
+
+/* عناصر الفورم */
+
+.popup-content input,
+.popup-content select{
+    width: 100%;
+
+    margin: 10px 0;
+
+    padding: 10px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+}
+
+/* زر الإرسال */
+
+.popup-content button{
+    background: #38bdf8;
+    color: white;
+
+    border: none;
+
+    padding: 10px;
+
+    width: 100%;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+.popup-content button:hover{
+    background: #0ea5e9;
+}
